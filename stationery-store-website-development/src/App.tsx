@@ -425,12 +425,12 @@ function FeaturedProducts({ setCurrentPage }: { setCurrentPage: (page: Page) => 
 // Services Highlight Section
 function ServicesHighlight({ setCurrentPage }: { setCurrentPage: (page: Page) => void }) {
   const services = [
-    { name: 'Black & White Xerox', description: 'High-quality B&W copies at competitive rates', icon: Printer },
-    { name: 'Color Xerox', description: 'Vibrant color copies for all your needs', icon: Printer },
-    { name: 'Printing Services', description: 'Professional printing for documents & photos', icon: Printer },
+    { name: 'Black & White Xerox', description: 'High-quality B&W copies in A3 to A4 size', icon: Printer },
+    { name: 'Color Xerox', description: 'Vibrant color copies for all your needs in A3 to A4 size', icon: Printer },
+    { name: 'Printing Services', description: 'Professional printing for documents & photos in A3 to A4 size', icon: Printer },
     { name: 'Lamination', description: 'Protect your documents with lamination', icon: Printer },
     { name: 'Spiral Binding', description: 'Professional binding for reports & books', icon: Printer },
-    { name: 'Photo Copies', description: 'Quick & affordable photo copying', icon: Printer },
+    { name: 'Photo Copies', description: 'Quick & high-quality photo copying', icon: Printer },
   ];
 
   return (
@@ -469,7 +469,7 @@ function ServicesHighlight({ setCurrentPage }: { setCurrentPage: (page: Page) =>
               onClick={() => setCurrentPage('xerox')}
               className="inline-flex items-center bg-gradient-to-r from-blue-600 to-blue-700 text-white px-8 py-4 rounded-full font-semibold hover:from-blue-700 hover:to-blue-800 transition-all duration-300 hover:scale-105 shadow-lg hover:shadow-xl"
             >
-              View Pricing & Details
+              View Service Details
               <ArrowRight className="ml-2 h-5 w-5" />
             </button>
           </div>
@@ -827,12 +827,12 @@ function XeroxServicesPage() {
   }, []);
 
   const services = [
-    { name: 'Black & White Xerox', desc: 'Single Side: ₹1/page | Double Side: ₹2/page', icon: Printer },
-    { name: 'Color Xerox', desc: 'A4 Size: ₹5/page | A3 Size: ₹10/page', icon: Printer },
-    { name: 'Printing (B&W)', desc: 'A4: ₹2/page | Letter: ₹1.50/page', icon: Printer },
-    { name: 'Printing (Color)', desc: 'A4: ₹10/page | Photo: ₹25/page', icon: Printer },
-    { name: 'Lamination', desc: 'A4: ₹10 | A3: ₹15 | ID Card: ₹5', icon: Printer },
-    { name: 'Spiral Binding', desc: 'Black Coil: ₹30 | Blue Coil: ₹35 | White: ₹40', icon: Printer },
+    { name: 'Black & White Xerox', desc: 'Sizes supported: A3 to A4 size', icon: Printer },
+    { name: 'Color Xerox', desc: 'Sizes supported: A3 to A4 size', icon: Printer },
+    { name: 'Printing (B&W)', desc: 'Sizes supported: A3 to A4 size', icon: Printer },
+    { name: 'Printing (Color)', desc: 'Sizes supported: A3 to A4 size', icon: Printer },
+    { name: 'Lamination', desc: 'Sizes supported: A3 to A4 size', icon: Printer },
+    { name: 'Spiral Binding', desc: 'Sizes supported: A3 to A4 size', icon: Printer },
   ];
 
   return (
@@ -880,8 +880,8 @@ function XeroxServicesPage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Complete Price List</h2>
-              <p className="text-gray-600">Transparent pricing with no hidden charges</p>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Service Details</h2>
+              <p className="text-gray-600">Available services and supported sizes</p>
             </div>
           </ScrollReveal>
 
@@ -891,31 +891,21 @@ function XeroxServicesPage() {
                 <thead className="bg-blue-600 text-white">
                   <tr>
                     <th className="py-4 px-6 text-left font-semibold">Service</th>
-                    <th className="py-4 px-6 text-left font-semibold">Type</th>
-                    <th className="py-4 px-6 text-right font-semibold">Price</th>
+                    <th className="py-4 px-6 text-left font-semibold">Supported Sizes</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-gray-200">
                   {[
-                    { service: 'Black & White Xerox', type: 'A4 Single Side', price: '₹1/page' },
-                    { service: 'Black & White Xerox', type: 'A4 Double Side', price: '₹2/page' },
-                    { service: 'Color Xerox', type: 'A4 Size', price: '₹5/page' },
-                    { service: 'Color Xerox', type: 'A3 Size', price: '₹10/page' },
-                    { service: 'Printing (B&W)', type: 'A4 Page', price: '₹2/page' },
-                    { service: 'Printing (B&W)', type: 'Letter Size', price: '₹1.50/page' },
-                    { service: 'Printing (Color)', type: 'A4 Page', price: '₹10/page' },
-                    { service: 'Printing (Color)', type: 'Photo Print', price: '₹25/page' },
-                    { service: 'Lamination', type: 'A4 Size', price: '₹10' },
-                    { service: 'Lamination', type: 'A3 Size', price: '₹15' },
-                    { service: 'Lamination', type: 'ID Card', price: '₹5' },
-                    { service: 'Spiral Binding', type: 'Black Coil', price: '₹30' },
-                    { service: 'Spiral Binding', type: 'Blue Coil', price: '₹35' },
-                    { service: 'Spiral Binding', type: 'White Coil', price: '₹40' },
+                    { service: 'Black & White Xerox', size: 'A3 to A4 size' },
+                    { service: 'Color Xerox', size: 'A3 to A4 size' },
+                    { service: 'Printing (B&W)', size: 'A3 to A4 size' },
+                    { service: 'Printing (Color)', size: 'A3 to A4 size' },
+                    { service: 'Lamination', size: 'A3 to A4 size' },
+                    { service: 'Spiral Binding', size: 'A3 to A4 size' },
                   ].map((item, index) => (
                     <tr key={index} className="hover:bg-blue-50 transition-colors">
                       <td className="py-4 px-6 text-gray-900">{item.service}</td>
-                      <td className="py-4 px-6 text-gray-600">{item.type}</td>
-                      <td className="py-4 px-6 text-right font-semibold text-blue-600">{item.price}</td>
+                      <td className="py-4 px-6 text-gray-600">{item.size}</td>
                     </tr>
                   ))}
                 </tbody>
