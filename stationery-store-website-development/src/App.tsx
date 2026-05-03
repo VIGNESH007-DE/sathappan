@@ -368,12 +368,12 @@ function Hero({ setCurrentPage }: { setCurrentPage: (page: Page) => void }) {
 // Featured Products Section
 function FeaturedProducts({ setCurrentPage }: { setCurrentPage: (page: Page) => void }) {
   const products = [
-    { name: 'Premium Pens', price: '₹25 - ₹500', icon: '🖊️', category: 'Writing' },
-    { name: 'Notebooks', price: '₹30 - ₹300', icon: '📓', category: 'Paper' },
-    { name: 'School Supplies', price: '₹10 - ₹500', icon: '🎒', category: 'Education' },
-    { name: 'Office Essentials', price: '₹50 - ₹1000', icon: '📁', category: 'Office' },
-    { name: 'Art Materials', price: '₹20 - ₹800', icon: '🎨', category: 'Art' },
-    { name: 'Files & Folders', price: '₹15 - ₹200', icon: '📂', category: 'Organization' },
+    { name: 'Premium Pens', icon: '🖊️', category: 'Writing' },
+    { name: 'Notebooks', icon: '📓', category: 'Paper' },
+    { name: 'School Supplies', icon: '🎒', category: 'Education' },
+    { name: 'Office Essentials', icon: '📁', category: 'Office' },
+    { name: 'Art Materials', icon: '🎨', category: 'Art' },
+    { name: 'Files & Folders', icon: '📂', category: 'Organization' },
   ];
 
   return (
@@ -401,7 +401,6 @@ function FeaturedProducts({ setCurrentPage }: { setCurrentPage: (page: Page) => 
                   {product.category}
                 </span>
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">{product.name}</h3>
-                <p className="text-blue-600 font-semibold">{product.price}</p>
               </div>
             </ScrollReveal>
           ))}
@@ -741,40 +740,40 @@ function ProductsPage() {
     {
       name: 'School Supplies',
       products: [
-        { name: 'Notebooks (200 pages)', price: 45, image: '📓' },
-        { name: 'Pens (Box of 10)', price: 120, image: '🖊️' },
-        { name: 'Pencils (Box of 12)', price: 60, image: '✏️' },
-        { name: 'Erasers', price: 10, image: '🧹' },
-        { name: 'Geometry Box', price: 150, image: '📐' },
-        { name: 'School Bag', price: 450, image: '🎒' },
-        { name: 'Water Bottle', price: 180, image: '🍶' },
-        { name: 'Lunch Box', price: 200, image: '🥪' },
+        { name: 'Notebooks (200 pages)', image: '📓' },
+        { name: 'Pens (Box of 10)', image: '🖊️' },
+        { name: 'Pencils (Box of 12)', image: '✏️' },
+        { name: 'Erasers', image: '🧹' },
+        { name: 'Geometry Box', image: '📐' },
+        { name: 'School Bag', image: '🎒' },
+        { name: 'Water Bottle', image: '🍶' },
+        { name: 'Lunch Box', image: '🥪' },
       ],
     },
     {
       name: 'Office Supplies',
       products: [
-        { name: 'A4 Paper (Ream 500)', price: 350, image: '📄' },
-        { name: 'File Folders', price: 35, image: '📁' },
-        { name: 'Binders', price: 120, image: '📒' },
-        { name: 'Stapler', price: 85, image: '📎' },
-        { name: 'Calculator', price: 450, image: '🔢' },
-        { name: 'Desk Organizer', price: 280, image: '🗂️' },
-        { name: 'Marker Pens', price: 45, image: '🖍️' },
-        { name: 'Whiteboard', price: 550, image: '📋' },
+        { name: 'A4 Paper (Ream 500)', image: '📄' },
+        { name: 'File Folders', image: '📁' },
+        { name: 'Binders', image: '📒' },
+        { name: 'Stapler', image: '📎' },
+        { name: 'Calculator', image: '🔢' },
+        { name: 'Desk Organizer', image: '🗂️' },
+        { name: 'Marker Pens', image: '🖍️' },
+        { name: 'Whiteboard', image: '📋' },
       ],
     },
     {
       name: 'Art Materials',
       products: [
-        { name: 'Sketch Book', price: 180, image: '🎨' },
-        { name: 'Color Pencils (Set of 24)', price: 250, image: '🖍️' },
-        { name: 'Oil Pastels', price: 200, image: '🎨' },
-        { name: 'Water Colors', price: 350, image: '🌈' },
-        { name: 'Paint Brushes', price: 150, image: '🖌️' },
-        { name: 'Canvas', price: 250, image: '🖼️' },
-        { name: 'Craft Paper', price: 80, image: '🎯' },
-        { name: 'Glue', price: 45, image: '🔗' },
+        { name: 'Sketch Book', image: '🎨' },
+        { name: 'Color Pencils (Set of 24)', image: '🖍️' },
+        { name: 'Oil Pastels', image: '🎨' },
+        { name: 'Water Colors', image: '🌈' },
+        { name: 'Paint Brushes', image: '🖌️' },
+        { name: 'Canvas', image: '🖼️' },
+        { name: 'Craft Paper', image: '🎯' },
+        { name: 'Glue', image: '🔗' },
       ],
     },
   ];
@@ -810,7 +809,6 @@ function ProductsPage() {
                       {product.image}
                     </div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-2">{product.name}</h3>
-                    <p className="text-xl font-bold text-blue-600">₹{product.price}</p>
                   </div>
                 </ScrollReveal>
               ))}
