@@ -676,9 +676,6 @@ function ProductsPage() {
         { name: 'Pencils (Box of 12)', image: '✏️' },
         { name: 'Erasers', image: '🧹' },
         { name: 'Geometry Box', image: '📐' },
-        { name: 'School Bag', image: '🎒' },
-        { name: 'Water Bottle', image: '🍶' },
-        { name: 'Lunch Box', image: '🥪' },
       ],
     },
     {
