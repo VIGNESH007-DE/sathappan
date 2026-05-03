@@ -78,7 +78,7 @@ function Navigation({ currentPage, setCurrentPage }: { currentPage: Page; setCur
           <div className="flex items-center cursor-pointer" onClick={() => setCurrentPage('home')}>
             <ShoppingBag className="h-8 w-8 text-blue-600" />
             <div className="ml-2">
-              <h1 className="text-sm font-bold text-blue-600">SATHAPPAN</h1>
+              <h1 className="text-sm font-bold text-blue-600">SASTHA</h1>
               <p className="text-xs text-gray-500">Stationery Store</p>
             </div>
           </div>
@@ -169,12 +169,12 @@ function Footer({ setCurrentPage }: { setCurrentPage: (page: Page) => void }) {
             <div className="flex items-center mb-4">
               <ShoppingBag className="h-8 w-8 text-blue-400" />
               <div className="ml-2">
-                <h3 className="font-bold text-blue-400">SATHAPPAN</h3>
+                <h3 className="font-bold text-blue-400">SASTHA</h3>
                 <p className="text-xs text-gray-400">Stationery Store</p>
               </div>
             </div>
             <p className="text-gray-400 text-sm">
-              Your trusted partner for all stationery and printing needs since 1995.
+              Your trusted partner for all stationery and printing needs.
             </p>
           </div>
 
@@ -250,7 +250,7 @@ function Footer({ setCurrentPage }: { setCurrentPage: (page: Page) => void }) {
         {/* Bottom Bar */}
         <div className="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-400 text-sm">
-            © {currentYear} Sathappan Stationery Store. All rights reserved.
+            © {currentYear} Sastha Stationery Store. All rights reserved.
           </p>
           <div className="flex space-x-4 mt-4 md:mt-0">
             <a href="#" className="text-gray-400 hover:text-blue-400 transition-colors">
@@ -310,7 +310,7 @@ function Hero({ setCurrentPage }: { setCurrentPage: (page: Page) => void }) {
 
           <ScrollReveal delay={100}>
             <h1 className="text-4xl md:text-6xl font-bold mb-4">
-              Sathappan Stationery Store
+              Sastha Stationery Store
             </h1>
             <p className="text-xl md:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto">
               Your One-Stop Stationery & Xerox Solution
@@ -350,10 +350,7 @@ function Hero({ setCurrentPage }: { setCurrentPage: (page: Page) => void }) {
                 <CheckCircle className="h-5 w-5 mr-2 text-green-300" />
                 <span>Fast Services</span>
               </div>
-              <div className="flex items-center">
-                <CheckCircle className="h-5 w-5 mr-2 text-green-300" />
-                <span>25+ Years Experience</span>
-              </div>
+
             </div>
           </ScrollReveal>
         </div>
@@ -548,7 +545,7 @@ function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <ScrollReveal>
             <h1 className="text-4xl md:text-5xl font-bold mb-4">About Us</h1>
-            <p className="text-xl text-blue-100">Serving our community with quality stationery since 1995</p>
+            <p className="text-xl text-blue-100">Serving our community with quality stationery</p>
           </ScrollReveal>
         </div>
       </section>
@@ -561,7 +558,7 @@ function AboutPage() {
               <div>
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
                 <p className="text-gray-600 mb-4">
-                  Sathappan Stationery Store was established in 1995 with a simple mission: to provide quality stationery products at affordable prices to our community.
+                  Sastha Stationery Store was established with a simple mission: to provide quality stationery products at affordable prices to our community.
                 </p>
                 <p className="text-gray-600 mb-4">
                   What started as a small shop has grown into a trusted destination for students, teachers, office workers, and businesses alike. Over the years, we've expanded our offerings to include comprehensive printing and xerox services.
@@ -575,8 +572,8 @@ function AboutPage() {
               <div className="bg-gradient-to-br from-blue-100 to-blue-50 rounded-2xl p-8 h-96 flex items-center justify-center">
                 <div className="text-center">
                   <ShoppingBag className="h-24 w-24 text-blue-600 mx-auto mb-4" />
-                  <p className="text-2xl font-bold text-gray-900">25+ Years</p>
-                  <p className="text-gray-600">Of Trusted Service</p>
+                  <p className="text-2xl font-bold text-gray-900">Trusted</p>
+                  <p className="text-gray-600">Service Provider</p>
                 </div>
               </div>
             </ScrollReveal>
@@ -619,7 +616,7 @@ function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             {[
-              { value: '25+', label: 'Years Experience' },
+              { value: '100%', label: 'Satisfaction' },
               { value: '10K+', label: 'Happy Customers' },
               { value: '500+', label: 'Products' },
               { value: '50+', label: 'Daily Visitors' },
@@ -898,10 +895,7 @@ function ContactPage() {
     window.scrollTo(0, 0);
   }, []);
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    alert('Thank you for your message! We will get back to you soon.');
-  };
+
 
   return (
     <div className="min-h-screen">
@@ -963,60 +957,17 @@ function ContactPage() {
           {/* Contact Form & Map */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <ScrollReveal>
-              <div>
-                <h2 className="text-3xl font-bold text-gray-900 mb-6">Send us a Message</h2>
-                <form onSubmit={handleSubmit} className="space-y-6">
-                  <div>
-                    <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-                      Your Name
-                    </label>
-                    <input
-                      type="text"
-                      id="name"
-                      required
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors"
-                      placeholder="Enter your name"
-                    />
-                  </div>
-                  <div>
-                    <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-2">
-                      Phone Number
-                    </label>
-                    <input
-                      type="tel"
-                      id="phone"
-                      required
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors"
-                      placeholder="Enter your phone number"
-                    />
-                  </div>
-                  <div>
-                    <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
-                      Your Message
-                    </label>
-                    <textarea
-                      id="message"
-                      required
-                      rows={4}
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors resize-none"
-                      placeholder="How can we help you?"
-                    ></textarea>
-                  </div>
-                  <button
-                    type="submit"
-                    className="w-full bg-blue-600 text-white py-4 rounded-lg font-semibold hover:bg-blue-700 transition-all duration-300 hover:shadow-lg flex items-center justify-center"
-                  >
-                    <Mail className="mr-2 h-5 w-5" />
-                    Send Message
-                  </button>
-                </form>
-
-                <div className="mt-6">
+              <div className="h-full flex flex-col justify-center">
+                <h2 className="text-3xl font-bold text-gray-900 mb-6">Chat With Us</h2>
+                <p className="text-gray-600 mb-8">
+                  We're available on WhatsApp! Send us a message directly for any inquiries, orders, or support.
+                </p>
+                <div>
                   <a
                     href="https://wa.me/919786993001"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block w-full bg-green-500 text-white py-4 rounded-lg font-semibold hover:bg-green-600 transition-all duration-300 hover:shadow-lg flex items-center justify-center"
+                    className="inline-flex w-full bg-green-500 text-white px-8 py-4 rounded-lg font-semibold hover:bg-green-600 transition-all duration-300 hover:shadow-lg items-center justify-center"
                   >
                     <svg className="h-6 w-6 mr-3" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
@@ -1032,7 +983,7 @@ function ContactPage() {
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Find Us on Map</h2>
                 <div className="rounded-2xl overflow-hidden shadow-lg">
                   <iframe
-                    src="https://maps.google.com/maps?q=No.%2039/2,%20Sivagamy%20Amman%20Koil%20Street,%20Chidambaram&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    src="https://maps.google.com/maps?q=11%C2%B024'09.5%22N+79%C2%B041'27.8%22E&t=&z=17&ie=UTF8&iwloc=&output=embed"
                     width="100%"
                     height="400"
                     style={{ border: 0 }}
