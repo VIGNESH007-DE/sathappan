@@ -228,16 +228,20 @@ function Footer({ setCurrentPage }: { setCurrentPage: (page: Page) => void }) {
             <h4 className="font-semibold mb-4">Contact Us</h4>
             <ul className="space-y-3 text-sm text-gray-400">
               <li className="flex items-start">
-                <MapPin className="h-4 w-4 mr-2 mt-1 text-blue-400" />
-                <span>123 Main Street, City Center, Tamil Nadu, India</span>
+                <MapPin className="h-4 w-4 mr-2 mt-1 text-blue-400 flex-shrink-0" />
+                <span>No. 39/2, Sivagamy Amman Koil Street<br/>Near Kanjithotti<br/>Chidambaram – 608 001</span>
               </li>
               <li className="flex items-center">
-                <Phone className="h-4 w-4 mr-2 text-blue-400" />
-                <span>+91 98765 43210</span>
+                <Phone className="h-4 w-4 mr-2 text-blue-400 flex-shrink-0" />
+                <span>+91 97869 93001, +91 76391 93001</span>
               </li>
               <li className="flex items-center">
-                <Clock className="h-4 w-4 mr-2 text-blue-400" />
-                <span>Mon - Sat: 9AM - 8PM</span>
+                <Mail className="h-4 w-4 mr-2 text-blue-400 flex-shrink-0" />
+                <span>sathappan.vvn@gmail.com</span>
+              </li>
+              <li className="flex items-center">
+                <Clock className="h-4 w-4 mr-2 text-blue-400 flex-shrink-0" />
+                <span>7:00 AM - 9:30 PM</span>
               </li>
             </ul>
           </div>
@@ -272,7 +276,7 @@ function Footer({ setCurrentPage }: { setCurrentPage: (page: Page) => void }) {
 function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/919876543210"
+      href="https://wa.me/919786993001"
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-all duration-300 hover:scale-110 hover:shadow-green-500/50 animate-pulse"
@@ -479,66 +483,6 @@ function ServicesHighlight({ setCurrentPage }: { setCurrentPage: (page: Page) =>
   );
 }
 
-// Testimonials Section
-function Testimonials() {
-  const testimonials = [
-    {
-      name: 'Rama Krishnan',
-      role: 'School Teacher',
-      rating: 5,
-      text: 'Best stationery store in town! They have everything I need for my class at very reasonable prices.',
-    },
-    {
-      name: 'Priya Lakshmi',
-      role: 'College Student',
-      rating: 5,
-      text: 'Their xerox and printing services are excellent. Fast service and great quality every time!',
-    },
-    {
-      name: 'Siva Kumar',
-      role: 'Business Owner',
-      rating: 5,
-      text: 'I\'ve been their customer for 10 years. Reliable service and always very helpful staff.',
-    },
-  ];
-
-  return (
-    <section className="py-20 bg-blue-600">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <ScrollReveal>
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-              What Our Customers Say
-            </h2>
-            <p className="text-blue-100 max-w-2xl mx-auto">
-              Trusted by thousands of customers over 25+ years
-            </p>
-          </div>
-        </ScrollReveal>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {testimonials.map((testimonial, index) => (
-            <ScrollReveal key={testimonial.name} delay={index * 100}>
-              <div className="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
-                <div className="flex mb-4">
-                  {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="h-5 w-5 text-yellow-400 fill-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-600 mb-6 italic">"{testimonial.text}"</p>
-                <div>
-                  <h4 className="font-semibold text-gray-900">{testimonial.name}</h4>
-                  <p className="text-sm text-blue-600">{testimonial.role}</p>
-                </div>
-              </div>
-            </ScrollReveal>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 // CTA Section
 function CTASection({ setCurrentPage }: { setCurrentPage: (page: Page) => void }) {
   return (
@@ -561,7 +505,7 @@ function CTASection({ setCurrentPage }: { setCurrentPage: (page: Page) => void }
                 Get Directions
               </button>
               <a
-                href="tel:+919876543210"
+                href="tel:+919786993001"
                 className="bg-white text-gray-900 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-all duration-300 hover:scale-105 shadow-lg flex items-center justify-center"
               >
                 <Phone className="mr-2 h-5 w-5" />
@@ -586,7 +530,6 @@ function HomePage({ setCurrentPage }: { setCurrentPage: (page: Page) => void }) 
       <Hero setCurrentPage={setCurrentPage} />
       <FeaturedProducts setCurrentPage={setCurrentPage} />
       <ServicesHighlight setCurrentPage={setCurrentPage} />
-      <Testimonials />
       <CTASection setCurrentPage={setCurrentPage} />
     </>
   );
@@ -913,12 +856,7 @@ function XeroxServicesPage() {
             </div>
           </ScrollReveal>
 
-          <ScrollReveal delay={400}>
-            <div className="mt-8 bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-r-lg">
-              <p className="text-yellow-800 font-semibold">💡 Special Offer!</p>
-              <p className="text-yellow-700">Get 20% discount on bulk orders (100+ pages). Contact us for corporate rates!</p>
-            </div>
-          </ScrollReveal>
+
         </div>
       </section>
 
@@ -980,35 +918,44 @@ function ContactPage() {
       {/* Contact Info */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
             <ScrollReveal>
-              <div className="bg-gray-50 rounded-2xl p-8 text-center hover:shadow-lg transition-shadow">
+              <div className="bg-gray-50 rounded-2xl p-6 text-center hover:shadow-lg transition-shadow h-full">
                 <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <MapPin className="h-8 w-8 text-blue-600" />
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-2">Visit Our Store</h3>
-                <p className="text-gray-600">123 Main Street, City Center</p>
-                <p className="text-gray-600">Tamil Nadu, India - 600001</p>
+                <h3 className="text-xl font-semibold text-gray-900 mb-2">Visit Us</h3>
+                <p className="text-gray-600 text-sm">No. 39/2, Sivagamy Amman Koil Street</p>
+                <p className="text-gray-600 text-sm">Near Kanjithotti, Chidambaram – 608 001</p>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={100}>
-              <div className="bg-gray-50 rounded-2xl p-8 text-center hover:shadow-lg transition-shadow">
+              <div className="bg-gray-50 rounded-2xl p-6 text-center hover:shadow-lg transition-shadow h-full">
                 <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Phone className="h-8 w-8 text-blue-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">Call Us</h3>
-                <p className="text-gray-600">+91 98765 43210</p>
-                <p className="text-gray-600">+91 98765 43211</p>
+                <p className="text-gray-600">+91 97869 93001</p>
+                <p className="text-gray-600">+91 76391 93001</p>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={200}>
-              <div className="bg-gray-50 rounded-2xl p-8 text-center hover:shadow-lg transition-shadow">
+              <div className="bg-gray-50 rounded-2xl p-6 text-center hover:shadow-lg transition-shadow h-full">
+                <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Mail className="h-8 w-8 text-blue-600" />
+                </div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-2">Email Us</h3>
+                <p className="text-gray-600">sathappan.vvn@gmail.com</p>
+              </div>
+            </ScrollReveal>
+            <ScrollReveal delay={300}>
+              <div className="bg-gray-50 rounded-2xl p-6 text-center hover:shadow-lg transition-shadow h-full">
                 <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Clock className="h-8 w-8 text-blue-600" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">Working Hours</h3>
-                <p className="text-gray-600">Monday - Saturday</p>
-                <p className="text-gray-600">9:00 AM - 8:00 PM</p>
+                <p className="text-gray-600">Everyday</p>
+                <p className="text-gray-600">7:00 AM - 9:30 PM</p>
               </div>
             </ScrollReveal>
           </div>
@@ -1066,7 +1013,7 @@ function ContactPage() {
 
                 <div className="mt-6">
                   <a
-                    href="https://wa.me/919876543210"
+                    href="https://wa.me/919786993001"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block w-full bg-green-500 text-white py-4 rounded-lg font-semibold hover:bg-green-600 transition-all duration-300 hover:shadow-lg flex items-center justify-center"
@@ -1085,7 +1032,7 @@ function ContactPage() {
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Find Us on Map</h2>
                 <div className="rounded-2xl overflow-hidden shadow-lg">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125337.56463683285!2d80.18238695603757!3d12.972443910929002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52f6364359214d%3A0x9a4b8e0c9a2b6c3d!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1645000000000!5m2!1sen!2sin"
+                    src="https://maps.google.com/maps?q=No.%2039/2,%20Sivagamy%20Amman%20Koil%20Street,%20Chidambaram&t=&z=15&ie=UTF8&iwloc=&output=embed"
                     width="100%"
                     height="400"
                     style={{ border: 0 }}
@@ -1098,10 +1045,10 @@ function ContactPage() {
                 <div className="mt-8 bg-blue-50 rounded-2xl p-6">
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">📍 Location</h3>
                   <p className="text-gray-600 mb-2">
-                    We are conveniently located in the heart of the city center, easily accessible by public transport and with ample parking space nearby.
+                    No. 39/2, Sivagamy Amman Koil Street, Near Kanjithotti, Chidambaram – 608 001.
                   </p>
                   <p className="text-gray-600">
-                    Look for our blue signage next to the main road. We're just 2 minutes from the Central Bus Stand!
+                    Easily accessible and ready to serve all your stationery and printing needs!
                   </p>
                 </div>
               </div>
