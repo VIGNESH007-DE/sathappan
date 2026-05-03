@@ -986,9 +986,18 @@ function ContactPage() {
                   <p className="text-gray-600 mb-2">
                     No. 39/2, Sivagamy Amman Koil Street, Near Kanjithotti, Chidambaram – 608 001.
                   </p>
-                  <p className="text-gray-600">
+                  <p className="text-gray-600 mb-6">
                     Easily accessible and ready to serve all your stationery and printing needs!
                   </p>
+                  <a
+                    href="https://www.google.com/maps/dir/?api=1&destination=11.402639,79.691056"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full sm:w-auto bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-all duration-300 shadow-md items-center justify-center"
+                  >
+                    <MapPin className="mr-2 h-5 w-5" />
+                    Get Directions
+                  </a>
                 </div>
               </div>
             </ScrollReveal>
